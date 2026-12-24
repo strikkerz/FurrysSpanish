@@ -746,5 +746,60 @@
     "added": "2026-12-22",
     "expires": "2027-01-21",
     "photo": ""
+  },
+  {
+    "id": "NeoZero__",
+    "rank": "Dancer",
+    "group": "",
+    "phrase": "Vip de 『 Suri 』",
+    "banner": 8,
+    "card": 66,
+    "added": "2026-12-24",
+    "expires": "2027-01-23",
+    "photo": ""
+  },
+  {
+    "id": "Amarok47",
+    "rank": "VIPFurrys",
+    "group": "",
+    "phrase": "Vip de 『 Suri 』",
+    "banner": 8,
+    "card": 67,
+    "added": "2026-12-24",
+    "expires": "2027-01-23",
+    "photo": ""
+  },
+  {
+    "id": "_Mapachi_",
+    "rank": "VIPFurrys",
+    "group": "",
+    "phrase": "Vip de 『 Suri 』",
+    "banner": 8,
+    "card": 68,
+    "added": "2026-12-24",
+    "expires": "2027-01-23",
+    "photo": ""
+  },
+  {
+    "id": "Fizz Fluff",
+    "rank": "VIPFurrys",
+    "group": "",
+    "phrase": "Vip de 『 Suri 』",
+    "banner": 8,
+    "card": 69,
+    "added": "2026-12-24",
+    "expires": "2027-01-23",
+    "photo": ""
+  },
+  {
+    "id": "・ＭＩＧ－Ｔ・",
+    "rank": "VIPFurrys",
+    "group": "",
+    "phrase": "Vip de 『 Suri 』",
+    "banner": 8,
+    "card": 70,
+    "added": "2026-12-24",
+    "expires": "2027-01-23",
+    "photo": ""
   }
 ]
